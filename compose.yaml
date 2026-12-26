@@ -1,0 +1,57 @@
+name: finance
+services:
+  mcp:
+    image: finance-mcp:local
+    build: .
+    init: true
+    restart: unless-stopped
+    user: '${FINANCE_UID:-1000}:${FINANCE_GID:-1000}'
+    environment:
+      FINANCE_USER_MODE: '${FINANCE_USER_MODE:-multi}'
+      PUBLIC_URL: '${PUBLIC_URL:?Set PUBLIC_URL in .env}'
+      BIND_HOST: 0.0.0.0
+      PORT: '3847'
+      CREDENTIALS_KEY_FILE: /run/secrets/credentials.key
+      SECRETS_FILE: /run/secrets/finance.env
+      AUDIT_DB_PATH: /app/data/audit.sqlite
+      TRUSTED_PROXY_IPS: '${TRUSTED_PROXY_IPS:?Set TRUSTED_PROXY_IPS in .env}'
+      SETTINGS_FILE: /run/finance-settings/settings.json
+    ports:
+      - '127.0.0.1:3847:3847'
+    volumes:
+      - type: bind
+        source: ./private-settings
+        target: /run/finance-settings
+        bind:
+          create_host_path: false
+      - audit-data:/app/data
+      - type: bind
+        source: ./secrets/finance.env
+        target: /run/secrets/finance.env
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./secrets/credentials.key
+        target: /run/secrets/credentials.key
+        read_only: true
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    shm_size: 256m
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+      - seccomp=./deploy/chromium-seccomp.json
+    pids_limit: 256
+    mem_limit: 1536m
+    cpus: 2
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: '2'
+volumes:
+  audit-data:
