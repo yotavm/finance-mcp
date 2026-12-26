@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="288" viewBox="0 0 1080 288" fill="#58182f">
+  <title>Finance MCP — Your money. Your server. Your AI.</title>
+  <defs>
+    <clipPath id="edge"><rect width="1080" height="288" rx="24"/></clipPath>
+    <path id="wave" d="M610 465C720 290 680 10 840 98S1030 150 1110 -310"/>
+    <g id="lines">
+      <use href="#wave"/>
+      <use href="#wave" y="8"/>
+      <use href="#wave" y="16"/>
+      <use href="#wave" y="24"/>
+      <use href="#wave" y="32"/>
+      <use href="#wave" y="40"/>
+    </g>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1080" height="288" fill="#f9c6c5"/>
+    <g fill="none" stroke="#58182f" stroke-width="1.6">
+      <use href="#lines" y="-144"/>
+      <use href="#lines" y="-96"/>
+      <use href="#lines" y="-48"/>
+      <use href="#lines"/>
+      <use href="#lines" y="48"/>
+      <use href="#lines" y="96"/>
+      <use href="#lines" y="144"/>
+      <use href="#lines" y="192"/>
+      <use href="#lines" y="240"/>
+    </g>
+    <g font-family="Arial, sans-serif">
+      <text x="53" y="145" font-size="87" font-weight="bold" letter-spacing="-4">Finance MCP</text>
+      <text x="58" y="207" font-size="34" letter-spacing="-1">Your money. Your server. Your AI.</text>
+    </g>
+    <circle cx="867" cy="144" r="110" stroke="#f9c6c5" stroke-width="9"/>
+    <path transform="translate(798 78) scale(4)" fill="#f9c6c5" d="M3 9 10 2H31L24 9ZM3 20 10 13H24L17 20ZM3 31V24H10Z"/>
+  </g>
+</svg>

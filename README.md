@@ -1,25 +1,28 @@
+<h1 align="center">
+  <img src="assets/brand/github.svg" width="100%" alt="Finance MCP — Your money. Your server. Your AI.">
+</h1>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/mark-dark.svg">
-    <img src="assets/brand/mark.svg" alt="" width="68">
-  </picture>
+  Ask Claude, ChatGPT or another MCP client about your Israeli bank accounts and cards.<br>
+  <strong>Self-hosted</strong> · Read-only tools · OAuth access you can revoke
 </p>
-<h1 align="center">Finance MCP</h1>
-<p align="center"><strong>Ask your AI assistant about your Israeli bank accounts and cards.</strong><br>
-Self-hosted in Docker · Read-only tools · TypeScript and React</p>
 <p align="center">
   <a href="docs/deploy.md#deploy-with-docker"><img src="docs/docker-button.svg" alt="Deploy with Docker" width="214"></a>
 </p>
 <p align="center">
   <a href="#first-connection">First connection</a> ·
+  <a href="#what-can-i-ask">Example questions</a> ·
   <a href="#choose-a-workspace-mode">Workspace modes</a> ·
   <a href="docs/operations.md">Operator guide</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
 
-> “Which subscriptions on my Max card got more expensive this year?”
+## What happens when you ask?
 
-Finance MCP signs in to the selected provider when you ask. It checks recurring charges on your server and returns likely subscriptions, price changes and estimated renewal dates. Your assistant can answer without receiving the whole statement.
+> Which subscriptions on my Max card got more expensive this year?
+
+Finance MCP signs in to Max on your server and checks recurring charges. Your assistant gets likely subscriptions, price changes and estimated renewal dates. Your bank password stays on your server.
+
+You choose what each assistant can access. Start with summaries, enable subscription insights for questions like this one, or grant transaction access when you need individual charges.
 
 Built on [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank-scrapers). The catalog includes Mizrahi, Max, Leumi, Hapoalim, Isracard and [other providers](docs/operations.md#providers-and-login-fields). Login requirements and available history vary. Website changes and verification challenges can interrupt access.
 
