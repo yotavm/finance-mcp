@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="214" height="44" viewBox="0 0 214 44">
-  <rect width="214" height="44" rx="22" fill="#58182f"/>
-  <g fill="#f9c6c5" font-family="Arial,sans-serif" font-weight="bold" font-size="15">
-    <path d="M16 21h5v5h-5zm6 0h5v5h-5zm6 0h5v5h-5zm-6-6h5v5h-5zm6 0h5v5h-5zm0-6h5v5h-5zM15 28h21l4-4 3 2-5 5H18z"/>
+  <rect width="214" height="44" rx="22" fill="#3925ca"/>
+  <g fill="#fff887" font-family="Arial,sans-serif" font-weight="bold" font-size="15">
+    <path fill="#ffa4fc" d="M16 21h5v5h-5zm6 0h5v5h-5zm6 0h5v5h-5zm-6-6h5v5h-5zm6 0h5v5h-5zm0-6h5v5h-5zM15 28h21l4-4 3 2-5 5H18z"/>
     <text x="54" y="27">Deploy with Docker</text>
   </g>
 </svg>
