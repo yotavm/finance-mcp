@@ -10,23 +10,17 @@
   </defs>
   <g clip-path="url(#edge)">
     <rect width="1080" height="288" fill="url(#arcade)"/>
-    <g fill="#fff887" font-family="Arial,sans-serif">
-      <text x="50" y="146" font-size="86" font-weight="700" letter-spacing="-4">Finance MCP</text>
-      <text x="53" y="207" font-size="31" letter-spacing="-.6">Your money. Your server. Your AI.</text>
+    <g fill="#faf6ff">
+      <path transform="translate(38 19) scale(1.46875)" d="M3 9 10 2H31L24 9ZM3 20 10 13H24L17 20ZM3 31V24H10Z"/>
+      <text x="105" y="54" font-family="monospace" font-size="21" letter-spacing="2" xml:space="preserve">OPEN SOURCE   /   SELF-HOSTED</text>
+      <path d="M38 81H1042M38 245H1042" stroke="#faf6ff" stroke-width="2"/>
+      <text x="39" y="207" font-family="Georgia, 'Times New Roman', serif" font-size="109" letter-spacing="-6">Finance MCP</text>
+      <rect x="703" y="107" width="13" height="113" rx="6" fill="#ffa4fc"/>
+      <g font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="-1">
+        <text x="782" y="132">Your money.</text>
+        <text x="782" y="175">Your server.</text>
+        <text x="782" y="218">Your AI.</text>
+      </g>
     </g>
-    <g fill="none" stroke="#ffa4fc" stroke-width="2">
-      <path stroke-width="3" d="M692 48C800 48 749 144 868 144M648 144H868M692 240C800 240 749 144 868 144"/>
-      <circle cx="913" cy="144" r="98" opacity=".81"/>
-      <circle cx="913" cy="144" r="125" opacity=".62"/>
-      <circle cx="913" cy="144" r="152" opacity=".43"/>
-      <circle cx="913" cy="144" r="179" opacity=".24"/>
-    </g>
-    <g fill="#ffa4fc">
-      <circle cx="692" cy="48" r="11"/>
-      <circle cx="648" cy="144" r="11"/>
-      <circle cx="692" cy="240" r="11"/>
-      <circle cx="913" cy="144" r="72"/>
-    </g>
-    <path transform="translate(870 103) scale(2.5625)" fill="#151083" d="M3 9 10 2H31L24 9ZM3 20 10 13H24L17 20ZM3 31V24H10Z"/>
   </g>
 </svg>
